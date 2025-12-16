@@ -4,7 +4,18 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="90899815-dbca-49c7-bc0b-906294e354f3" name="Changes" comment="" />
+    <list default="true" id="90899815-dbca-49c7-bc0b-906294e354f3" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/wanderlust-backend/src/main/java/com/jeenath/wanderlust/controller/RoomController.java" beforeDir="false" afterPath="$PROJECT_DIR$/wanderlust-backend/src/main/java/com/jeenath/wanderlust/controller/RoomController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/wanderlust-backend/src/main/java/com/jeenath/wanderlust/model/BookedRoom.java" beforeDir="false" afterPath="$PROJECT_DIR$/wanderlust-backend/src/main/java/com/jeenath/wanderlust/model/BookedRoom.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/wanderlust-backend/src/main/java/com/jeenath/wanderlust/security/WebSecurityConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/wanderlust-backend/src/main/java/com/jeenath/wanderlust/security/WebSecurityConfig.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/wanderlust-backend/src/main/java/com/jeenath/wanderlust/security/jwt/JwtUtils.java" beforeDir="false" afterPath="$PROJECT_DIR$/wanderlust-backend/src/main/java/com/jeenath/wanderlust/security/jwt/JwtUtils.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/wanderlust-backend/src/main/java/com/jeenath/wanderlust/service/BookingService.java" beforeDir="false" afterPath="$PROJECT_DIR$/wanderlust-backend/src/main/java/com/jeenath/wanderlust/service/BookingService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/wanderlust-backend/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/wanderlust-backend/src/main/resources/application.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/wanderlust-frontend/src/components/room/RoomCard.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/wanderlust-frontend/src/components/room/RoomCard.jsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/wanderlust-frontend/src/components/utils/ApiFunctions.js" beforeDir="false" afterPath="$PROJECT_DIR$/wanderlust-frontend/src/components/utils/ApiFunctions.js" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -13,18 +24,18 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
-  "lastFilter": {
-    "state": "OPEN",
-    "assignee": "Jeenath-Beevi"
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;Jeenath-Beevi&quot;
   }
-}]]></component>
-  <component name="GithubPullRequestsUISettings"><![CDATA[{
-  "selectedUrlAndAccountId": {
-    "url": "https://github.com/Jeenath-Beevi/Wanderlust_Hotel_Booking_Application.git",
-    "accountId": "f256c774-dae0-4bbb-86cd-9c17eac5b414"
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/Jeenath-Beevi/Wanderlust_Hotel_Booking_Application.git&quot;,
+    &quot;accountId&quot;: &quot;f256c774-dae0-4bbb-86cd-9c17eac5b414&quot;
   }
-}]]></component>
+}</component>
   <component name="ProjectColorInfo">{
   &quot;customColor&quot;: &quot;&quot;,
   &quot;associatedIndex&quot;: 6
@@ -34,14 +45,15 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "git-widget-placeholder": "main",
-    "last_opened_file_path": "C:/Users/My/Documents/Project/Wanderlust"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/My/Documents/Wanderlust&quot;
   }
-}]]></component>
+}</component>
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
       <changelist id="90899815-dbca-49c7-bc0b-906294e354f3" name="Changes" comment="" />
